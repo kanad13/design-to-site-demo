@@ -49,3 +49,7 @@ A demo kit that shows a mixed audience of front-end engineers and senior leaders
 On Windows, copy the `030-workspace` folder to a location outside the repository in File Explorer, and delete the copy to reset.
 
 See [090-tests/README.md](090-tests/README.md) for the full verification gates.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

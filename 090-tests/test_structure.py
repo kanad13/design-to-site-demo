@@ -71,7 +71,7 @@ class LayoutTests(unittest.TestCase):
             self.assertTrue(match and int(match.group(1)) % 10 == 0, f"{rel(file)} needs an NNN- prefix in steps of ten")
 
     def test_root_holds_only_standard_files(self):
-        allowed = {"README.md", "AGENTS.md", ".gitignore"}
+        allowed = {"README.md", "AGENTS.md", ".gitignore", "LICENSE"}
         stray = {f.name for f in FILES if f.parent == ROOT} - allowed
         self.assertFalse(stray, f"stray root files: {sorted(stray)}")
 
