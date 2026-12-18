@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Fernly logo">
+  <rect width="40" height="40" rx="12" fill="#2F6F4E"/>
+  <path d="M20 31V19" stroke="#F6F8F5" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M20 21c0-5 3.5-8.5 9-9 .2 5.500-3.500 9-9 9z" fill="#F6F8F5"/>
+  <path d="M20 25c0-4-3-7-8-7.500-.2 5 3 7.500 8 7.500z" fill="#BFE0CC"/>
+</svg>

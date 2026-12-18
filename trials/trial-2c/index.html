@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernly · Plants thrive when you never forget them</title>
+  <meta name="description" content="Fernly turns plant care into a simple routine, with reminders that fit your home, your plants and your week.">
+  <meta name="theme-color" content="#2F6F4E">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Fernly home">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>Fernly</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="#contact">Get started</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge">New · Seasonal watering plans</p>
+          <h1>Plants thrive when you never forget them.</h1>
+          <p class="lead">Fernly turns plant care into a simple routine, with reminders that fit your home, your plants and your week.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Start free</a>
+            <a class="btn btn-ghost" href="#features">See how it works</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.svg" alt="Illustration of a potted plant in the sun" width="520" height="440">
+          <p class="chip"><span class="chip-dot" aria-hidden="true"></span>Next watering · Today</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Everything your plants need</h2>
+          <p>Three small tools that make a big difference.</p>
+        </div>
+        <ul class="card-grid">
+          <li class="card">
+            <span class="card-icon" aria-hidden="true"></span>
+            <h3>Smart schedules</h3>
+            <p>Fernly learns each plant's light, pot size and season, then tells you exactly when to water.</p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true"></span>
+            <h3>Gentle reminders</h3>
+            <p>One calm nudge at the right moment. No noisy alerts, no guilt.</p>
+          </li>
+          <li class="card">
+            <span class="card-icon" aria-hidden="true"></span>
+            <h3>Growth journal</h3>
+            <p>Snap a photo each week and watch your plants change over time.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div class="container">
+        <h2>Join 40,000 plant parents</h2>
+        <ul class="stats">
+          <li><span class="stat-num">40k+</span><span class="stat-label">Plant parents</span></li>
+          <li><span class="stat-num">1.2M</span><span class="stat-label">Waterings logged</span></li>
+          <li><span class="stat-num">4.8</span><span class="stat-label">App rating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2>Say hello</h2>
+          <p>Questions, ideas or a stubborn cactus? Send us a note and we will reply within two working days.</p>
+          <a class="contact-email" href="mailto:hello@fernly.example">hello@fernly.example</a>
+        </div>
+
+        <div class="form-card">
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required minlength="10" aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">Send message</button>
+          </form>
+          <p class="form-success" id="form-success" role="status" tabindex="-1" hidden></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <a class="brand brand-small" href="#top" aria-label="Fernly home">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <span>Fernly</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#top">Privacy</a></li>
+        <li><a href="#top">Terms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="legal">© 2026 Fernly. Made for plant lovers.</p>
+    </div>
+  </footer>
+</body>
+</html>
